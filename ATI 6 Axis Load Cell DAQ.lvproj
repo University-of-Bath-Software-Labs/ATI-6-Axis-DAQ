@@ -20,6 +20,7 @@
 		</Item>
 		<Item Name="Controls" Type="Folder"/>
 		<Item Name="SubVIs" Type="Folder"/>
+		<Item Name="Load Cell Test.vi" Type="VI" URL="../Load Cell Test.vi"/>
 		<Item Name="Main.vi" Type="VI" URL="../Main.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
