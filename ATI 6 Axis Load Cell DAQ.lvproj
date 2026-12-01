@@ -23,6 +23,7 @@
 				<Item Name="Volt Chl.ctl" Type="VI" URL="../Controls/Channel Selection/Volt Chl.ctl"/>
 			</Item>
 			<Item Name="App Data.ctl" Type="VI" URL="../Controls/App Data.ctl"/>
+			<Item Name="DAQ Data.ctl" Type="VI" URL="../Controls/DAQ Data.ctl"/>
 			<Item Name="UI References.ctl" Type="VI" URL="../Controls/UI References.ctl"/>
 		</Item>
 		<Item Name="SubVIs" Type="Folder">
@@ -250,7 +251,7 @@
 			</Item>
 			<Item Name="PipeLogic.lvclass" Type="LVClass" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/PipeLogic/PipeLogic.lvclass"/>
 			<Item Name="ProbeFormatting.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ProbeSupport/ProbeFormatting.vi"/>
-			<Item Name="Stream-a[.](wfm(dbl)).lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Stream-a[.](wfm(dbl)).lvlib"/>
+			<Item Name="Stream-t&apos;DAQ Data.ctl&apos;.lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Stream-t&apos;DAQ Data.ctl&apos;.lvlib"/>
 			<Item Name="Update Probe Details String.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ProbeSupport/Update Probe Details String.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
