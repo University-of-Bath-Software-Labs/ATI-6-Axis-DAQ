@@ -36,6 +36,7 @@
 			<Item Name="Enable UI.vi" Type="VI" URL="../SubVIs/Enable UI.vi"/>
 			<Item Name="Initialise Front Panel.vi" Type="VI" URL="../SubVIs/Initialise Front Panel.vi"/>
 			<Item Name="Loop Error Stop.vi" Type="VI" URL="../SubVIs/Loop Error Stop.vi"/>
+			<Item Name="Write and Convert Waveform to File.vi" Type="VI" URL="../SubVIs/Write and Convert Waveform to File.vi"/>
 		</Item>
 		<Item Name="Load Cell Test.vi" Type="VI" URL="../Load Cell Test.vi"/>
 		<Item Name="Main.vi" Type="VI" URL="../Main.vi"/>
