@@ -32,6 +32,7 @@
 				<Item Name="DAQ Channel Dlg_V0.vi" Type="VI" URL="../SubVIs/Channel Selection/DAQ Channel Dlg_V0.vi"/>
 				<Item Name="PhyicalChannelConvertor_V0.vi" Type="VI" URL="../SubVIs/Channel Selection/PhyicalChannelConvertor_V0.vi"/>
 			</Item>
+			<Item Name="Convert Interval to Rate and N Samples.vi" Type="VI" URL="../SubVIs/Convert Interval to Rate and N Samples.vi"/>
 			<Item Name="Create File.vi" Type="VI" URL="../SubVIs/Create File.vi"/>
 			<Item Name="Enable UI.vi" Type="VI" URL="../SubVIs/Enable UI.vi"/>
 			<Item Name="Initialise Front Panel.vi" Type="VI" URL="../SubVIs/Initialise Front Panel.vi"/>
